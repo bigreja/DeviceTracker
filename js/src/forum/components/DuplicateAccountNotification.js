@@ -11,6 +11,10 @@ export default class DuplicateAccountNotification extends Notification {
     return actor ? app.route('user', { username: actor.username() }) : '#';
   }
 
+  excerpt() {
+    return null;
+  }
+
   content() {
     const notification = this.attrs.notification;
     const data = notification.content() || {};
